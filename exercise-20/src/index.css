@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Theme customization (Tailwind v4): midabbo cusub oo la isticmaali karo
+   sida bg-brand, text-brand-dark, ring-brand */
+@theme {
+  --color-brand: #9333ea;
+  --color-brand-dark: #7e22ce;
+}
